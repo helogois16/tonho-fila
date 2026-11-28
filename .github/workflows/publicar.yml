@@ -1,7 +1,6 @@
 name: Publicar Reels
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # desligado em 28/11/2026: os posts do Tonho agora sao programados no proprio Instagram
   workflow_dispatch:
 concurrency:
   group: publicar
